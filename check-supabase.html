@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body style="background:#111;color:white;padding:20px;font-family:Arial">
+<h2>BUKENYA SUPABASE TEST</h2>
+<p id="result">Checking...</p>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js?v=3"></script>
+<script>
+document.getElementById('result').textContent =
+ 'Library: ' + typeof window.supabase +
+ ' | Config: ' + typeof window.BMVJ_SUPABASE_CONFIG;
+</script>
+</body>
+</html>
